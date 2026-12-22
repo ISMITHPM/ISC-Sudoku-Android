@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Generated build output
+**/build/
+**/.gradle/
+**/release/
+**/debug/
+
+# Local Android and IDE configuration
+**/local.properties
+.idea/
+**/.idea/
+*.iml
+
+# Signing material and private environment files
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+
+# Generated packages and OS files
+*.apk
+*.aab
+*.zip
+.DS_Store
+Thumbs.db

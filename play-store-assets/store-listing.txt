@@ -1,0 +1,6 @@
+App name: Sudoku
+Package name: au.com.iansmithconsulting.sudoku
+Short Description: Enjoy Sudoku with three difficulty levels and a saved game.
+
+Full Description:
+Play Sudoku with three difficulty levels. Each puzzle has one solution, and your game is saved so you can return to it later. Use the number pad and helpful options to work through each grid, and choose Standard, Neon, Dark or Retro themes.

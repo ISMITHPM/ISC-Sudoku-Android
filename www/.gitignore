@@ -1,0 +1,29 @@
+
+# Node dependencies
+node_modules/
+
+# Build outputs
+dist/
+www/build/
+android/app/build/
+android/build/
+
+# Local Android Studio settings
+android/.gradle/
+android/local.properties
+android/.idea/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Debug and temporary files
+*.log
+*.tmp
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
