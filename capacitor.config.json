@@ -1,5 +1,5 @@
 {
   "appId": "au.com.iansmithconsulting.sudoku",
   "appName": "ISC Sudoku",
-  "webDir": "www"
+  "webDir": "../../iscwebsite_v1/isc_showcase/sudoku"
 }
